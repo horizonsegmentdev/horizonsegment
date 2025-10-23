@@ -1,0 +1,16 @@
+# Ignore all image types in assets/images/
+assets/images/*
+assets/products/*
+helo.html*
+index.html*
+
+# Optional: Ignore other large media
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.svg
+*.webp
+
+# Keep placeholder files if needed
+!.gitkeep
